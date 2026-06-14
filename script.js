@@ -26,15 +26,18 @@ function renderMembers() {
     const sites = siteData.sites;
 
     sites.forEach(site => {
-        const row = document.createElement('div');
+        const row = document.createElement('a');
         row.className = 'member-row';
+        row.href = site.website;
+        row.target = '_blank';
+        row.rel = 'noopener';
 
         const displayUrl = formatUrl(site.website);
 
         row.innerHTML = `
             <span class="name">${site.name}</span>
             <span class="year">${site.year}</span>
-            <span class="url"><a href="${site.website}" target="_blank" rel="noopener">${displayUrl}</a></span>
+            <span class="url">${displayUrl}</span>
         `;
 
         memberList.appendChild(row);

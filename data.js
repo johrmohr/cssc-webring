@@ -12,6 +12,11 @@ const siteData = {
             name: "Chris Yeh",
             year: "2026",
             website: "https://chrisyeh.dev"
+        },
+        {
+            name: "Max Zhang",
+            year: "2026",
+            website: "https://mxzhang.dev"
         }
     ]
 };

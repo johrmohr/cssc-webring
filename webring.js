@@ -109,16 +109,8 @@ function navigateWebring() {
 
     // Show redirecting message
     document.body.innerHTML = `
-        <div style="
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background: #0b111e;
-            color: #7588a3;
-            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-        ">
-            redirecting to ${formatUrl(targetSite)}...
+        <div class="redirect-screen">
+            <div class="redirect-message">redirecting...</div>
         </div>
     `;
 
